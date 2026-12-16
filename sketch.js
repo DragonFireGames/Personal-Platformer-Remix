@@ -498,7 +498,7 @@ function hitEnemy(enemy) {
 // Music
 
 // Create an HTML5 Audio element
-var music = loadSound("assets/sounds/music.mp3");
+var music = loadSound("assets/sounds/music.wav");
 music.loop = true;
 music.volume = 0.5;
 music.playing = false;

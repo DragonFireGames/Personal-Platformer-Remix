@@ -3,6 +3,9 @@
   "autoClearTerminal": false,
   "confirmBeforeReplace": true,
   "confirmBeforeDelete": true,
-  "showHiddenFolders": false,
-  "hideBrowserBar": true
+  "dimHiddenFolders": true,
+  "ignoreNodeModules": true,
+  "hideNodeModules": false,
+  "hideBrowserBar": true,
+  "showHiddenFolders": false
 }

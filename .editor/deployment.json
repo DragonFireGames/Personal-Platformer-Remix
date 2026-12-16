@@ -1,11 +1,12 @@
 {
-  "mode": "editor",
-  "url": "/",
-  "usePeerServer": false,
-  "branch": "",
-  "commit": "",
+  "thirdParty": false,
   "externalUrl": "",
-  "externalMode": "iframe",
-  "hookUrl": "",
-  "peerLayer": "Lyn4ku"
+  "branch": "main",
+  "commit": "latest",
+  "path": "/",
+  "usePeerServer": false,
+  "repo": {
+    "owner": "DragonFireGames",
+    "name": "Personal-Platformer-Remix"
+  }
 }
